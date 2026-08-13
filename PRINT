@@ -1,0 +1,5 @@
+Programa Que Pergunte Seu Nome e Sua Cidade, e lhe dê boas vindas!
+
+nome=input("Qual o seu nome?")
+cidade=input("Qual o seu município?")
+print("Caio Marcelo, Seja Bem Vindo à Navegantes!")
